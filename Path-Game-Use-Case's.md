@@ -70,3 +70,33 @@
 | Alternate Flow’s |  None |
 | Exception Flows |  1.Card not appear on screen <br>2.Right answer- don’t transfer to board screen <br>3.Wrong answer- not able to try again|
 | Post Conditions |  Roll Dice  |
+<br>
+<br>
+
+# Use-Case 6
+| Subject  | Description |
+| ------------- | ------------- |
+| Scenario Name  | Roll dice of 6 colors |
+| Goal  | To roll the dice and receive random color |
+| Brief Description  | The ability to roll the dice in order to progress in the game |
+| Actor’s | Child, Therapist |
+| Precondition's | The child should finish his task before he can roll the dice |
+| Basic Flow | 1. Press ‘Roll Dice’ button <br> 2. Receive random color<br> |
+| Alternate Flow’s | If the received color is ‘Red’ – the child receives surprise card |
+| Exception Flows | None |
+| Post Conditions | Progress on the path (according to the color) |
+<br>
+<br>
+
+# Use-Case 7
+| Subject  | Description |
+| ------------- | ------------- |
+| Scenario Name  | Roll dice of 6 colors |
+| Goal  | To roll the dice and receive random color |
+| Brief Description  | The ability to roll the dice in order to progress in the game |
+| Actor’s | Child, Therapist |
+| Precondition's | The child should finish his task before he can roll the dice |
+| Basic Flow | 1. Press ‘Roll Dice’ button <br> 2. Receive random color<br> |
+| Alternate Flow’s | If the received color is ‘Red’ – the child receives surprise card |
+| Exception Flows | None |
+| Post Conditions | Progress on the path (according to the color) |
