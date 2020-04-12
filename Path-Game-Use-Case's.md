@@ -1,4 +1,4 @@
-# Path Game Use-Case 
+# Use-Case 1
 | Subject  | Description |
 | ------------- | ------------- |
 | Scenario Name  | Add Topic include Add Cards   |
@@ -12,7 +12,7 @@
 | Post Conditions |  Topic is ready to be chosen by therapist |
 <br>
 <br>
-
+# Use-Case 2
 | Subject  | Description |
 | ------------- | ------------- |
 | Scenario Name  | Upload Picture   |
@@ -26,7 +26,7 @@
 | Post Conditions |  Picture stored in data base successfully  |
 <br>
 <br>
-
+# Use-Case 3
 | Subject  | Description |
 | ------------- | ------------- |
 | Scenario Name  | Choose Topic   |
@@ -38,10 +38,9 @@
 | Alternate Flow’s |  None |
 | Exception Flows | 1. Topic not marked <br> 2.Try to mark multiple topics <br>|
 | Post Conditions |  Start Game  |
-
 <br>
 <br>
-
+# Use-Case 4
 | Subject  | Description |
 | ------------- | ------------- |
 | Scenario Name  | Start Game   |
