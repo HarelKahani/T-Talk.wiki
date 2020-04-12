@@ -14,12 +14,12 @@
 
 | Subject  | Description |
 | ------------- | ------------- |
-| Scenario Name  | Add Topic include Add Cards   |
-| Goal  |  Therapist add session topic by adding card |
-| Brief Description  | By adding cards, Therapist build independently session topic for a specific desirable language disability to be therapied  |
+| Scenario Name  | Upload Picture   |
+| Goal  |  Store chosen picture’s in a dedicated data base to be re-used |
+| Brief Description  | The ability to upload a desired picture to a dedicated database  |
 | Actor’s |  Therapist |
-| Pre Conditions | None   |
-| Basic Flow | 1.Write topic name <br> 2.Add relevant card <br> 3.Save topic <br>|
+| Pre Conditions | An extension for Add Topic    |
+| Basic Flow | 1.Press upload dedicated button <br> 2.Chose desirable picture to be upload <br> 3.Press confirmation button <br>|
 | Alternate Flow’s |  None |
-| Exception Flows | 1. card not added <br> 2.fail to save topic|
-| Post Conditions |  Topic is ready to be chosen by therapist |
+| Exception Flows | 1. unsupported picture format <br> 2.limitation data size <br> 3.upload failure (networking, corrupted file)|
+| Post Conditions |  Picture stored in data base successfully  |
