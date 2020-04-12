@@ -115,3 +115,48 @@
 | Alternate Flow’s | None |
 | Exception Flows | None |
 | Post Conditions | Card task |
+<br>
+<br>
+
+# Use-Case 9
+| Subject  | Description |
+| ------------- | ------------- |
+| Scenario Name  | Surprise Card Task |
+| Goal  | Achieve the task on the card |
+| Brief Description  | On the card a figure is using an object. The child need to choose the same object, on the path |
+| Actor’s | Child, Therapist |
+| Precondition's | Roll the dice and receive ‘Red’ color |
+| Basic Flow | 1. Get surprise card task <br> 2. Choose correct item on path<br>|
+| Alternate Flow’s | ???? |
+| Exception Flows | ???? |
+| Post Conditions | Card task |
+<br>
+<br>
+
+# Use-Case 10
+| Subject  | Description |
+| ------------- | ------------- |
+| Scenario Name  | Review Session |
+| Goal  | Review session summary |
+| Brief Description  | The therapist can review the summary of the session |
+| Actor’s | Therapist |
+| Precondition's | The game ended |
+| Basic Flow | 1. Press 'Review Session' button <br> 2. Review summary of session<br> 3. Press 'Close' Button <br>|
+| Alternate Flow’s | None |
+| Exception Flows | None |
+| Post Conditions | Therapist exit session review |
+<br>
+<br>
+
+# Use-Case 11
+| Subject  | Description |
+| ------------- | ------------- |
+| Scenario Name  | Send Review |
+| Goal  | Send session’s review |
+| Brief Description  | Therapist send by email the summary of the session |
+| Actor’s | Therapist |
+| Precondition's | Session was reviews |
+| Basic Flow | 1. Press ‘Send Review’ button  <br> 2. Send review of session<br> 3. Receive session’s review by email<br>|
+| Alternate Flow’s | None |
+| Exception Flows | None |
+| Post Conditions | Email with session’s review is received |
