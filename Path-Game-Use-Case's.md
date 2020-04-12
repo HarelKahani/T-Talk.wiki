@@ -76,13 +76,13 @@
 # Use-Case 6
 | Subject  | Description |
 | ------------- | ------------- |
-| Scenario Name  | Roll dice of 6 colors |
-| Goal  | To roll the dice and receive random color |
+| Scenario Name  | Roll dice |
+| Goal  | To roll the dice and receive random color (out of 6)|
 | Brief Description  | The ability to roll the dice in order to progress in the game |
 | Actor’s | Child, Therapist |
-| Precondition's | The child should finish his task before he can roll the dice |
+| Precondition's | Finish task |
 | Basic Flow | 1. Press ‘Roll Dice’ button <br> 2. Receive random color<br> |
-| Alternate Flow’s | If the received color is ‘Red’ – the child receives surprise card |
+| Alternate Flow’s | If the received color is ‘Red’ then surprised card task is received |
 | Exception Flows | None |
 | Post Conditions | Progress on the path (according to the color) |
 <br>
@@ -91,12 +91,12 @@
 # Use-Case 7
 | Subject  | Description |
 | ------------- | ------------- |
-| Scenario Name  | Roll dice of 6 colors |
-| Goal  | To roll the dice and receive random color |
-| Brief Description  | The ability to roll the dice in order to progress in the game |
+| Scenario Name  | Walk On Path |
+| Goal  | Progress on the game-path |
+| Brief Description  | Progress to the designated square on the path according to the received color |
 | Actor’s | Child, Therapist |
-| Precondition's | The child should finish his task before he can roll the dice |
-| Basic Flow | 1. Press ‘Roll Dice’ button <br> 2. Receive random color<br> |
-| Alternate Flow’s | If the received color is ‘Red’ – the child receives surprise card |
+| Precondition's | Roll dice |
+| Basic Flow | 1. Progress on path <br> 2. Stop on designated square<br> |
+| Alternate Flow’s | None |
 | Exception Flows | None |
-| Post Conditions | Progress on the path (according to the color) |
+| Post Conditions | ???? |
