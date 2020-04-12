@@ -37,3 +37,18 @@
 | Alternate Flow’s |  None |
 | Exception Flows | 1. Topic not marked <br> 2.Try to mark multiple topics <br>|
 | Post Conditions |  Start Game  |
+
+<br>
+<br>
+
+| Subject  | Description |
+| ------------- | ------------- |
+| Scenario Name  | Start Game   |
+| Goal  |  Begin Therapy by Starting the Game sequence |
+| Brief Description  |  Load chosen topic to game sequence , start customized game sequence  |
+| Actor’s |  Therapist , Data Base |
+| Pre Conditions | Choose Topic    |
+| Basic Flow | 1.Press Start Game Button|
+| Alternate Flow’s |  None |
+| Exception Flows | 1. fail to load topic in the right game sequence|
+| Post Conditions |  Roll Dice  |
