@@ -1,10 +1,11 @@
 | Subject  | Description |
 | ------------- | ------------- |
-| Scenario Name  |   |
+| Scenario Name  |  |
 | Goal  |   |
 | Brief Description  |   |
-| Actor’s |   |
-| Basic Flow |   |
-| Alternate Flow’s |   |
-| Exception Flows |   |
-| Post Conditions |   |
+| Actor’s |  |
+| Pre Conditions |   |
+| Basic Flow | |
+| Alternate Flow’s |  |
+| Exception Flows | |
+| Post Conditions |  |
