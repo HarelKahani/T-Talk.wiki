@@ -12,6 +12,7 @@
 | Post Conditions |  Topic is ready to be chosen by therapist |
 <br>
 <br>
+
 # Use-Case 2
 | Subject  | Description |
 | ------------- | ------------- |
@@ -26,6 +27,7 @@
 | Post Conditions |  Picture stored in data base successfully  |
 <br>
 <br>
+
 # Use-Case 3
 | Subject  | Description |
 | ------------- | ------------- |
@@ -40,6 +42,7 @@
 | Post Conditions |  Start Game  |
 <br>
 <br>
+
 # Use-Case 4
 | Subject  | Description |
 | ------------- | ------------- |
