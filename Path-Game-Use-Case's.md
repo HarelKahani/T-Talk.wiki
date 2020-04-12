@@ -36,4 +36,4 @@
 | Basic Flow | 1.Mark desirable topic  <br> 2.Press OK button <br> |
 | Alternate Flow’s |  None |
 | Exception Flows | 1. Topic not marked <br> 2.Try to mark multiple topics <br>|
-| Post Conditions |  The game can start  |
+| Post Conditions |  Start Game  |
