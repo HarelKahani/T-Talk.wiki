@@ -46,12 +46,27 @@
 # Use-Case 4
 | Subject  | Description |
 | ------------- | ------------- |
+| Scenario Name  |  	Card Task   |
+| Goal  |  A card will be displayed on screen |
+| Brief Description  |  A card will appear on screen as a task to pass  |
+| Actor’s |  Therapist, child , Data Base |
+| Pre Conditions | Start Game   |
+| Basic Flow | 1.Card appear on screen|
+| Alternate Flow’s |  None |
+| Exception Flows | 1. fail to load topic in the right game sequence|
+| Post Conditions |  Card Task  |
+<br>
+<br>
+
+# Use-Case 5
+| Subject  | Description |
+| ------------- | ------------- |
 | Scenario Name  | Start Game   |
 | Goal  |  Begin Therapy by Starting the Game sequence |
 | Brief Description  |  Load chosen topic to game sequence , start customized game sequence  |
 | Actor’s |  Therapist , Data Base |
 | Pre Conditions | Choose Topic    |
-| Basic Flow | 1.Press Start Game Button|
+| Basic Flow | 1.Card appear on screen <br>2.Right answer – go to game board <br>3.Wrong answer- try again|
 | Alternate Flow’s |  None |
-| Exception Flows | 1. fail to load topic in the right game sequence|
-| Post Conditions |  Card Task  |
+| Exception Flows |  1.Card not appear on screen <br>2.Right answer- don’t transfer to board screen <br>3.Wrong answer- not able to try again|
+| Post Conditions |  Roll Dice  |
