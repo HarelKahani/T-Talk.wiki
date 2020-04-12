@@ -54,4 +54,4 @@
 | Basic Flow | 1.Press Start Game Button|
 | Alternate Flow’s |  None |
 | Exception Flows | 1. fail to load topic in the right game sequence|
-| Post Conditions |  Roll Dice  |
+| Post Conditions |  Card Task  |
