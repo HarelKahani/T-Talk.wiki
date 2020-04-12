@@ -23,3 +23,17 @@
 | Alternate Flow’s |  None |
 | Exception Flows | 1. unsupported picture format <br> 2.limitation data size <br> 3.upload failure (networking, corrupted file)|
 | Post Conditions |  Picture stored in data base successfully  |
+<br>
+<br>
+
+| Subject  | Description |
+| ------------- | ------------- |
+| Scenario Name  | Choose Topic   |
+| Goal  |  Choose session topic for a desirable language disability as the main game theme|
+| Brief Description  | Therapist choose topic the session will based on  |
+| Actor’s |  Therapist , Data Base |
+| Pre Conditions | Add Topic    |
+| Basic Flow | 1.Mark desirable topic  <br> 2.Press OK button <br> |
+| Alternate Flow’s |  None |
+| Exception Flows | 1. Topic not marked <br> 2.Try to mark multiple topics <br>|
+| Post Conditions |  The game can start  |
