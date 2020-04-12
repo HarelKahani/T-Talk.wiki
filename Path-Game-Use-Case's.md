@@ -100,3 +100,18 @@
 | Alternate Flow’s | None |
 | Exception Flows | None |
 | Post Conditions | ???? |
+<br>
+<br>
+
+# Use-Case 8
+| Subject  | Description |
+| ------------- | ------------- |
+| Scenario Name  | Go To Color |
+| Goal  | Progress to the square with matched color |
+| Brief Description  | Progress to the designated square on the path according to the received color |
+| Actor’s | Child, Therapist |
+| Precondition's | Roll the dice and receive a color (not ‘Red’ color) |
+| Basic Flow | 1. Progress on path <br> 2. Stop on designated square with matched color<br> |
+| Alternate Flow’s | None |
+| Exception Flows | None |
+| Post Conditions | Card task |
