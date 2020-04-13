@@ -1,7 +1,7 @@
 # Use Case 1
 | Subject  | Description |
 | ------------- | ------------- |
-| Scenario Name  | Choose Category |
+| Scenario Name  |** Choose Category** |
 | Goal  | a category is chosen to start the game  |
 | Brief Description  | The therapist would choose the category of objects for the current game  |
 | Actor’s | Therapist, Game DB |
@@ -14,7 +14,7 @@
 # Use Case 2
 | Subject  | Description |
 | ------------- | ------------- |
-| Scenario Name  | Set Ball Settings |
+| Scenario Name  |**Set Ball Settings** |
 | Goal  | speed and size of all balls are modified to adjust game difficulty  |
 | Brief Description  | The therapist would change the speed and the size of the of the balls according to the childs dificulty level |
 | Actor’s | Therapist, Game DB |
@@ -27,10 +27,10 @@
 # Use Case 3
 | Subject  | Description |
 | ------------- | ------------- |
-| Scenario Name  | Start Game |
+| Scenario Name  |** Start Game** |
 | Goal  | Allowing child and therapist to prepare to start the game. |
 | Brief Description  | Transition screen to prepare to start the game. Pressing on start button will start the game. |
-| Actor’s | Therapist |
+| Actor’s | Therapist, Game DB |
 | Pre Conditions | Chosen category  |
 | Basic Flow |in the screen there will be a start button. pressing on it will start the game. |
 | Alternate Flow’s |N/A|
@@ -40,10 +40,10 @@
 # Use Case 4
 | Subject  | Description |
 | ------------- | ------------- |
-| Scenario Name  | Feed Fish |
+| Scenario Name  | **Feed Fish **|
 | Goal  | The child will move the fish around the screen to get it to all of the right balls of the category.  |
 | Brief Description  | Balls with pictuers of the category and balls with pictuers not in the category are moving freely in the screen. The fish is to be moved to the right balls |
-| Actor’s | Child, Therapist |
+| Actor’s | Child, Therapist, Game DB |
 | Pre Conditions | Game starts  |
 | Basic Flow |1. All balls are moving independetly around the screen. 2. Child will move the fish twords a ball with a picture of the chosen category. 3. The fish will "eat" the ball 4. Repeat 1-3 untill all category balls are gone. 5. Transition to "View all pictures" |
 | Alternate Flow’s |Ayware in 1-3 the therapist can freeze the screen to discuss verbaly the childs decision. |
@@ -54,12 +54,12 @@
 # Use Case 5
 | Subject  | Description |
 | ------------- | ------------- |
-| Scenario Name  | Feed Fish |
-| Goal  | The child will move the fish around the screen to get it to all of the right balls of the category.  |
-| Brief Description  | Balls with pictuers of the category and balls with pictuers not in the category are moving freely in the screen. The fish is to be moved to the right balls |
-| Actor’s | Child, Therapist |
-| Pre Conditions | Game starts  |
-| Basic Flow |1. All balls are moving independetly around the screen. 2. Child will move the fish twords a ball with a picture of the chosen category. 3. The fish will "eat" the ball 4. Repeat 1-3 untill all category balls are gone. 5. Transition to "View all pictures" |
-| Alternate Flow’s |Ayware in 1-3 the therapist can freeze the screen to discuss verbaly the childs decision. |
-| Exception Flows | If the fish "eats" the wrong ball the screen will freeze automaticly|
-| Post Conditions |All category balls are eaten |
+| Scenario Name  | **View All Pictures **|
+| Goal  | Full verbal discussion of the session while viewng all pictures |
+| Brief Description  |All picteures will be showen on the screen. The child and therapist can both choose a picture to discusse|
+| Actor’s | Child, Therapist, Game DB |
+| Pre Conditions | All category balls are gone  |
+| Basic Flow |1.All pictures are orginized on the screen. 2. Therapist or child can press on the pictuer to enalrge it and talk about it. 3. continue to game review |
+| Alternate Flow’s | N/A |
+| Exception Flows | N/A |
+| Post Conditions | N/A |
