@@ -8,3 +8,4 @@ This project goal is to create three interacrtive web games to allow speech ther
 * [Witch game](https://github.com/HarelKahani/T-Talk/wiki/Witch-Game-Use-Cases)
 
 ## Requirements
+* [Project Requirements](https://github.com/HarelKahani/T-Talk/wiki/Requirements)
