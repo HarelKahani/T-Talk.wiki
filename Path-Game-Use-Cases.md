@@ -4,7 +4,7 @@
 | ------------- | ------------- |
 | Scenario Name  | Add Topic include Add Cards   |
 | Goal  |  Therapist add session topic by adding card |
-| Brief Description  | By adding cards, Therapist build independently session topic for a specific desirable language disability to be therapied  |
+| Brief Description  | By adding cards, Therapist build independently session topic for a specific desirable language disability to be treated  |
 | Actor’s |  Therapist , Data Base |
 | Pre Conditions | None   |
 | Basic Flow | 1.Write topic name <br> 2.Add relevant card <br> 3.Save topic <br>|
