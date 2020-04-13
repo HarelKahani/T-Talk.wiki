@@ -1,5 +1,5 @@
 # Welcome to the T-Talk Games wiki!
-This project goal is to create three interacrtive web games to allow speech therapists have a remote therapy session with exercises and langueges practice.
+This project goal is to create three interacrtive web games to allow speech therapists have a remote therapy session with exercises and langueges practice. 🔢 
 
 ## Use cases
 
