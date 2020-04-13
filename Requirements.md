@@ -1,4 +1,4 @@
-##infrastructure
+## infrastructure
 | Req. ID | Requirement Description |	Functional / Non-Functional|Epic
 | ------------- | ------------- | ------------- | ------------- |
 | A1  | The game shall be supported by these browsers: Chrome, Edge, Safari, and Firefox.  | Functional |  Integration  |
@@ -7,8 +7,8 @@
 |  B1  |  The game link shall be private |  Non-Functional  |  Game Entrance  |
 |  B2 |  The game will be started only when 2 users connected- therapist and patient | Functional  |  Game Entrance |
 
-##Path-Game REQ.
 
+## Path-Game REQ.
 | Req. ID | Requirement Description |	Functional / Non-Functional|Epic
 | ------------- | ------------- | ------------- | ------------- |
 | P1  | Therapist ability to add/remove topic  | Functional |  Game Design |
