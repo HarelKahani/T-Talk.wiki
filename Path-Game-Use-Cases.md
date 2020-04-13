@@ -100,7 +100,7 @@
 | Basic Flow | 1. Progress on path <br> 2. Stop on designated square<br> |
 | Alternate Flow’s | None |
 | Exception Flows | None |
-| Post Conditions | ???? |
+| Post Conditions | Go to color or surprise card task |
 <br>
 <br>
 
