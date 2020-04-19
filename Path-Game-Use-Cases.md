@@ -44,7 +44,8 @@
 <br>
 <br>
 
-# Use-Case 4
+#Game Session - use case flow
+## Use-Case 4
 | Subject  | Description |
 | ------------- | ------------- |
 | Scenario Name  |  	Card Task   |
@@ -59,7 +60,7 @@
 <br>
 <br>
 
-# Use-Case 5
+## Use-Case 5
 | Subject  | Description |
 | ------------- | ------------- |
 | Scenario Name  | Start Game   |
@@ -74,7 +75,7 @@
 <br>
 <br>
 
-# Use-Case 6
+## Use-Case 6
 | Subject  | Description |
 | ------------- | ------------- |
 | Scenario Name  | Roll dice |
@@ -89,7 +90,7 @@
 <br>
 <br>
 
-# Use-Case 7
+## Use-Case 7
 | Subject  | Description |
 | ------------- | ------------- |
 | Scenario Name  | Walk On Path |
@@ -104,7 +105,7 @@
 <br>
 <br>
 
-# Use-Case 8
+## Use-Case 8
 | Subject  | Description |
 | ------------- | ------------- |
 | Scenario Name  | Go To Color |
@@ -119,7 +120,7 @@
 <br>
 <br>
 
-# Use-Case 9
+## Use-Case 9
 | Subject  | Description |
 | ------------- | ------------- |
 | Scenario Name  | Surprise Card Task |
