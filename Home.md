@@ -1,3 +1,5 @@
+
+![](https://github.com/HarelKahani/T-Talk/blob/master/proj_img/t-talk-logo-003.png?raw=true)
 # Welcome to the T-Talk Games wiki!
 This project goal is to create three interacrtive web games to allow speech therapists have a remote therapy session with exercises and langueges practice. 🔢 
 
