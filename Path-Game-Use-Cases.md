@@ -45,7 +45,7 @@
 <br>
 <br>
 
-# Use-Case 4 - Game Session flow
+# Use-Case 4 - Game Play flow
 ## Use-Case 4.1
 | Subject  | Description |
 | ------------- | ------------- |
