@@ -130,8 +130,8 @@
 | Actor’s | Child, Therapist |
 | Precondition's | Roll the dice and receive ‘Red’ color |
 | Basic Flow | 1. Get surprise card task <br> 2. Choose correct item on path<br>|
-| Alternate Flow’s | ???? |
-| Exception Flows | ???? |
+| Alternate Flow’s | None |
+| Exception Flows | None |
 | Post Conditions | Card task |
 <br>
 <br>
