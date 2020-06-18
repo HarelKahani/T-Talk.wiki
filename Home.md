@@ -16,4 +16,4 @@ This project goal is to create three interacrtive web games to allow speech ther
 * [https://www.t-talk.co.il/](https://www.t-talk.co.il/)
 
 ## Risk Managment 
-* [Risks]()
+* [Risks](https://github.com/HarelKahani/T-Talk/wiki/Risk-Managment)
