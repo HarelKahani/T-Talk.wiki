@@ -3,6 +3,9 @@
 # Welcome to the T-Talk Games wiki!
 This project goal is to create three interacrtive web games to allow speech therapists have a remote therapy session with exercises and langueges practice. 🔢 
 
+## The Game 
+* [T-Talk Path Game](https://game-t-talk.web.app/)
+
 ## Use cases
 
 * [Fish game](https://github.com/HarelKahani/T-Talk/wiki/Fish-Game-Use-Cases)
